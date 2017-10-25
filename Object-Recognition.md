@@ -15,5 +15,14 @@
        * Add more data by augmenting data.
        * More layers help. Especially CNN layers. 
        * Increase number of filters and increase filter sizeIn general
+       * Compare models at a smaller epoch. so far found 5 epochs is enough to see if models will outperform each 
+other
+       * Learning rate optimizer - use adaptive. this can speed up learning as well as prevent from choosing too high of learning rate
+  * Overfitting:
+       * Maxpooling for CNN layers. Use max pooling in between successive layers of CNN. this helps down sample
+       * Use dropout in between dense layers ( drop out of 0.5)
+  * In general, 
+       * selecting model architecture was key in getting a good model. 
+       * need a good modeling framework to test different model architectures quickly to make improvements
 
 ### 3.Model Evaluation
