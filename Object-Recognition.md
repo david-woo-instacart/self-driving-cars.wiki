@@ -11,7 +11,7 @@
 ### 2.Model Architecture
   * Bootstrap. Find baseline models and use this as a starting point
   * Underfitting: 
-       * Data is kind. Explore data. See which classes model performs poorly on for clues
+       * Data is king. Explore data. See which classes model performs poorly on for clues
        * Add more data by augmenting data.
        * More layers help. Especially CNN layers. 
        * Increase number of filters and increase filter sizeIn general
@@ -26,3 +26,9 @@ other
        * need a good modeling framework to test different model architectures quickly to make improvements
 
 ### 3.Model Evaluation
+       * Analyzing classes where model did well and did poorly can help give clues on how to improve the model
+       * Tools are : i) plotting images and classes predicted ii) confusion matrix
+
+### 4. Modeling pipeline
+       * Forming a good modeling pipeline is actually high leverage to improve models
+       * Some hacks i) can continue epochs from last iteration ii) random search to find optimal architectures iii) use others models as a baseline and search from there iv) explore and plot dataset to give intuition on what data processing techniques are important
