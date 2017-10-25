@@ -5,4 +5,8 @@
 
 ## Steps to create a object recognition model
 ### 1.Data Processing
-  * 
+  * Normalization. Why normalization is important? Link
+  * Augmentation. Affine transformation ( rotation, crop, blue, translate)
+  * Brightness/Intensity/Contrast. Enhance features in image by normalizing contrast
+### 2.Model Architecture
+### 3.Model Evaluation
