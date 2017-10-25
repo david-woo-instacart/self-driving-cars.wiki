@@ -10,5 +10,10 @@
   * Brightness/Intensity/Contrast. Enhance features in image by normalizing contrast
 ### 2.Model Architecture
   * Bootstrap. Find baseline models and use this as a starting point
-  * Underfitting: In general, more CNN layers help with underfitting
+  * Underfitting: 
+       * Data is kind. Explore data. See which classes model performs poorly on for clues
+       * Add more data by augmenting data.
+       * More layers help. Especially CNN layers. 
+       * Increase number of filters and increase filter sizeIn general
+
 ### 3.Model Evaluation
