@@ -9,4 +9,6 @@
   * Augmentation. Affine transformation ( rotation, crop, blue, translate)
   * Brightness/Intensity/Contrast. Enhance features in image by normalizing contrast
 ### 2.Model Architecture
+  * Bootstrap. Find baseline models and use this as a starting point
+  * Underfitting: In general, more CNN layers help with underfitting
 ### 3.Model Evaluation
