@@ -8,8 +8,7 @@
   * Exploration. Check what classes are being presented and distribution. Think about impact on generalization of model. Choices here are whether to balance the sample set. Model will be biased towards picking the more frequently occurring sign and whether this is ok
   * Cleaning. Are images of high quality? Check Brightness/Intensity/Contrast of images. This can be done manually by taking a sample of images. However, there are probably ways to plot histograms of this Dark images or images that are too bright may need to have their contracts normalized. Use [Contrast Limit Histograms](https://github.com/david-woo-instacart/self-driving-cars/blob/master/traffic-classifier/pyimagesearch/data/data_processor.py#L98) to equalize images. 
   * Normalization. In deep neural networks, there are independencies on weights on different layers, each increase or decrease in weights in sensitive to what it represents. Normalize values to help the model train better, each update in weights is consistent across the network. _**Current state of the art**_: Histogram normalization techniques seems to be [dominant](http://www.wseas.us/e-library/conferences/2009/cambridge/ISPRA/ISPRA24.pdf) technique
-  * Augmentation. Affine transformation ( rotation, crop, blue, translate)
-  * Brightness/Intensity/Contrast. Enhance features in image by normalizing contrast
+  * Augmentation. Affine transformation ( rotation, crop, blue, translate) [Code](https://github.com/david-woo-instacart/self-driving-cars/blob/master/traffic-classifier/pyimagesearch/data/data_processor.py#L56) Keras also has functions but may only have a fixed list of transformations available
 ### 2.Model Architecture
   * Bootstrap. Find baseline models and use this as a starting point
   * Underfitting: 
