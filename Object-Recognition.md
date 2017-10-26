@@ -6,6 +6,7 @@
 ## Steps to create a object recognition model
 ### 1.Data Processing
   * Exploration. Check what classes are being presented and distribution. Think about impact on generalization of model. Choices here are whether to balance the sample set. Model will be biased towards picking the more frequently occurring sign and whether this is ok
+  * Cleaning. Are images of high quality? Check Brightness/Intensity/Contrast of images. This can be done manually by taking a sample of images. However, there are probably ways to plot histograms of this Dark images or images that are too bright may need to have their contracts normalized. Use [Contrast Limit Histograms](https://github.com/david-woo-instacart/self-driving-cars/blob/master/traffic-classifier/pyimagesearch/data/data_processor.py#L98) to equalize images. 
   * Normalization. Why normalization is important? Link
   * Augmentation. Affine transformation ( rotation, crop, blue, translate)
   * Brightness/Intensity/Contrast. Enhance features in image by normalizing contrast
