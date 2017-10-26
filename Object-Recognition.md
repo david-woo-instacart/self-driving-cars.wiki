@@ -5,6 +5,7 @@
 
 ## Steps to create a object recognition model
 ### 1.Data Processing
+  * Exploration. Check what classes are being presented and distribution. Think about impact on generalization of model. Choices here are whether to balance the sample set. Model will be biased towards picking the more frequently occurring sign and whether this is ok
   * Normalization. Why normalization is important? Link
   * Augmentation. Affine transformation ( rotation, crop, blue, translate)
   * Brightness/Intensity/Contrast. Enhance features in image by normalizing contrast
