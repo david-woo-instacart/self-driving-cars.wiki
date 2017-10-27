@@ -9,9 +9,9 @@
 
 ### How
 1. Calibration files are needed. This is done in a few steps, the best is to think of the different coordinates
-a) 3d Lidar Coordinates to 3d Camera Coordinates. Lidar position vs Camera position. ( This is fixed body transformation : translation, rotation)
-b) 3d Camera Coordinates to 2d Image Coordinates. Image coordinates is what the camera sees (i.e what your eye sees, this is done through projection ( i.e keep width and height and use depth to scale image)
-c) 2d Image coordinates to pixel coordinates. Finally, pixel coordinates is what camera outputs ( i.e camera sees images upside down) This is done through most rotation and scaling
+* a) 3d Lidar Coordinates to 3d Camera Coordinates. Lidar position vs Camera position. ( This is fixed body transformation : translation, rotation)
+* b) 3d Camera Coordinates to 2d Image Coordinates. Image coordinates is what the camera sees (i.e what your eye sees, this is done through projection ( i.e keep width and height and use depth to scale image)
+* c) 2d Image coordinates to pixel coordinates. Finally, pixel coordinates is what camera outputs ( i.e camera sees images upside down) This is done through most rotation and scaling
 
 ### Some examples and working code
 
