@@ -3,6 +3,12 @@
 2. Describe how this is done
 
 ### Why
+1. Obstacle detection. Cars need to know what is around them.
+2. Obstacle localization. Cars then need to know the distance between them and the obstacles.
+3. Obstacle detection and localization means cars need to [detect objects in 3d](https://www.cv-foundation.org/openaccess/content_iccv_2013/papers/Lin_Holistic_Scene_Understanding_2013_ICCV_paper.pdf). If they can detect in 3d they can better interact with obstacles. Imagine parallel parking, or lane passing.
+4. Where do 2d boxes fail? how to 3d boxes help?
+3. Cameras are cheap and available. Often can detect images but are not good at telling distance.
+4. Solution: monocular 3D object detection. Often robots may only have one camera.
 1. Camera images are useful for image classification : car, pedestrian, traffic light, bicycle
 2. However, it is hard to tell the distance. Is a car further away or just smaller in size?
 3. LiDAR can tell us the distance, how far something is away. However, some short comings, the frequency at which we can get LiDAR is lower, for further away points we may only have a few point cloud points and also may not give us the entire 3d body of a image ( i.e just the front of the car). LiDAR is great with depth but may not be comprehensive with image classification.
