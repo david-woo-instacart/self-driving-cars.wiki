@@ -38,6 +38,7 @@ Competition or Benchmarks
 
 Tutorial Goal
 * Use point cloud data to teach classier how to draw 3d bounding boxes on 2d image
+* See working example here on how [3d](https://github.com/experiencor/image-to-3d-bbox) bounding boxes were discovered 
 
 Practical Notes
 * Point cloud gives alot of data per frame. 116k points per frame. this is alot of data and increases volume to process. often we may want to down size this
