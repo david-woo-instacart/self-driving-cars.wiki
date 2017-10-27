@@ -14,6 +14,8 @@
 * c) 2d Image coordinates to pixel coordinates. Finally, pixel coordinates is what camera outputs ( i.e camera sees images upside down) This is done through most rotation and scaling
 
 ### Some examples and working code
-
+Let's do this in steps
+* 1. Show in point cloud coordinates [Example](https://github.com/david-woo-instacart/self-driving-cars/blob/master/plane-segmentation-2d-projection/KITTI_projection_v5_Tutorial.ipynb) 
+* Image![Bird Eye View](https://github.com/david-woo-instacart/self-driving-cars/blob/master/images/point_cloud_projection/bird_eye_view.png)
 
 
