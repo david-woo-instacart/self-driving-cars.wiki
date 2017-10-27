@@ -17,5 +17,13 @@
 Let's do this in steps
 * 1. Show in point cloud coordinates [Example](https://github.com/david-woo-instacart/self-driving-cars/blob/master/plane-segmentation-2d-projection/KITTI_projection_v5_Tutorial.ipynb) 
 * ![Bird Eye View](https://github.com/david-woo-instacart/self-driving-cars/blob/master/images/point_cloud_projection/bird_eye_view.png)
+* Car moves from left to right and you can clearly see the 3 cars in front of it
+* Next show 3d point cloud on camera image. also in same file
+* 3d point cloud X homogenous coordinates X normalization = 2d pixel coordinates
+* Give intuition on homogenous coordinates
+
+Practical Notes
+* Point cloud gives alot of data per frame. 116k points per frame. this is alot of data and increases volume to process. often we may want to down size this
+* Often times, we think of region of interest as well
 
 
