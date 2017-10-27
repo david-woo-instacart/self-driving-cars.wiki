@@ -16,6 +16,6 @@
 ### Some examples and working code
 Let's do this in steps
 * 1. Show in point cloud coordinates [Example](https://github.com/david-woo-instacart/self-driving-cars/blob/master/plane-segmentation-2d-projection/KITTI_projection_v5_Tutorial.ipynb) 
-* Image![Bird Eye View](https://github.com/david-woo-instacart/self-driving-cars/blob/master/images/point_cloud_projection/bird_eye_view.png)
+* ![Bird Eye View](https://github.com/david-woo-instacart/self-driving-cars/blob/master/images/point_cloud_projection/bird_eye_view.png)
 
 
