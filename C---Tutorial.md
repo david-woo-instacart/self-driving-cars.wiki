@@ -1,0 +1,15 @@
+### Concepts that I think are useful
+
+* Pointers, 
+* Classes and object oriented programming concepts (i.e Inheritance / Polymorphism)
+* Data structures
+* vectors, hash tables, maps, sets, stacks/queues/lists
+* Algorithms ( not so much to implement from scratch but which algorithm to use in different scenarios)
+* sorting
+* binary search
+* merge
+* modifying sequence operations ( rotate) 
+
+TODO: why these are important
+
+Concepts I've learned so far
