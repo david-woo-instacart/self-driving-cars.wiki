@@ -12,6 +12,9 @@
 
 TODO: why these are important
 
+Resources:
+* https://classroom.udacity.com/courses/ud210
+
 Best [IDE](http://www.cyberprogrammers.net/2015/11/top-9-best-cc-ides-for-windowsmac-os.html) for C++
 
 Concepts I've learned so far. Best way might be to show it.
