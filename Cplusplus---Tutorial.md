@@ -16,3 +16,8 @@ Best [IDE](http://www.cyberprogrammers.net/2015/11/top-9-best-cc-ides-for-window
 
 Concepts I've learned so far. Best way might be to show it.
 a) Have to build first before can run problem.
+b) Tutorial to 
+i) create header file. [Header](https://github.com/david-woo-instacart/self-driving-cars/blob/master/cplusplus_tutorials/src/functions.hpp) file contains definitions of user defined functions. Keeps code organized and group functions logically. This typically ends in hpp.
+ii) [Main](https://github.com/david-woo-instacart/self-driving-cars/blob/master/cplusplus_tutorials/src/tutorials.cpp). header file how to do a task. Main says what task to do.
+iii) Also learn about pointers. the gist is (Address) &a << (Name) a << (Value) 54. Something like in real life, i have a name, address and my age.
+
