@@ -31,4 +31,8 @@ Tutorial on how to sort in c++
     * Divide and conquer searches. divide the list into sub list and sort them separately and then combine them together
 * Considerations
     * Time to completion: some searches take e(n) time , where n is the number of elements. this means that the more elements there are the search time would increase exponential. it should actually be more of a decay function, the max time a sort can take is that if it had to sequentially search through each element
+    * [Big O Notation](https://en.wikipedia.org/wiki/Big_O_notation), this can thought of as the growth function O(n). How does the time grow with n? I think this we may not need to memorize and can do a quick look up.
+    * Storage, can we sort it in place or we need to create multiple arrays ( i.e memory)
+    * Search is done through an array which allows access to any index, whereas list have to index sequentially.
+
 
