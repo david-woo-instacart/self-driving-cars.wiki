@@ -67,7 +67,7 @@ Tutorial on how to sort in c++
 
 `// returning array. since we are editing the array, we can return a void function and we can access the array from the code that called the function`
 
-`// [print](https://stackoverflow.com/questions/1370323/printing-an-array-in-c) contents of an array is done by iterating`
+`// print contents of an array is done by iterating` [print](https://stackoverflow.com/questions/1370323/printing-an-array-in-c)
 
 `// knowing the size of array is done through getting the side of the array / divided by the same of it's address. `
 
