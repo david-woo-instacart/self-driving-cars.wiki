@@ -60,7 +60,8 @@ Tutorial on how to sort in c++
 `}`
 
 `// c++. Say you want to pass in array, do some manipulation in a function and then return the array. in c++, you can't return arrays but you can return a computation of the array. `
-`if you want to do some manipulation on the array and return the array, you can [pass the pointer](https://www.tutorialspoint.com/cplusplus/cpp_passing_arrays_to_functions.htm) which is the address of the array. I think rationale is that in c++ it's declarative, so it i passed in a copy it would not know which address to store the new array or it could be preventative to prevent introducing orphan arrays that are not managed.`
+`if you want to do some manipulation on the array and return the array, you can pass the pointer which is the address of the array. I think rationale is that in c++ it's declarative, so it i passed in a copy it would not know which address to store the new array or it could be preventative to prevent introducing orphan arrays that are not managed.`
+[pass the pointer](https://www.tutorialspoint.com/cplusplus/cpp_passing_arrays_to_functions.htm)
 
 `// after passing the pointer, we can then modify the array directly`
 
