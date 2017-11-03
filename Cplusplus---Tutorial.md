@@ -42,7 +42,9 @@ Tutorial on how to sort in c++
 
 * Implementation
   * A few things about writing in c++
-        `int varA;`
+        
+       `// in c++, you need to specify the value type of array. the size is optional.
+        int arrA[8];`
 
 
 
