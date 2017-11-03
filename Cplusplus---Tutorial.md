@@ -24,3 +24,11 @@ b) Tutorial to
 * ii) [Main](https://github.com/david-woo-instacart/self-driving-cars/blob/master/cplusplus_tutorials/src/tutorials.cpp). header file how to do a task. Main says what task to do.
 * iii) Also learn about pointers. the gist is (Address) &a << (Name) a << (Value) 54. Something like in real life, i have a name, address and my age.
 
+Tutorial on how to sort in c++
+* Why sort? Sort occurs in many applications: search rankings, listing, information retrieval. Utility is in more efficient information retrieval.
+* Types of sort
+    * Sequential searches. iterate each element one by one and sort them. i.e a teacher going down a line of students and ordering them by height
+    * Divide and conquer searches. divide the list into sub list and sort them separately and then combine them together
+* Considerations
+    * Time to completion: some searches take e(n) time , where n is the number of elements. this means that the more elements there are the search time would increase exponential. it should actually be more of a decay function, the max time a sort can take is that if it had to sequentially search through each element
+
