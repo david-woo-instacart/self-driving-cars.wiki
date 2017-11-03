@@ -36,9 +36,9 @@ Tutorial on how to sort in c++
     * Search is done through an array which allows access to any index, whereas list have to index sequentially.
 * Solutions or Algorithms
     * Merge sort. Concept:
-            * * Divide array into half
-            * * Sort each half
-            * * Merge and sort each half
+      * Divide array into half
+      * Sort each half
+      * Merge and sort each half
 
 * Implementation
 
