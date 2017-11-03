@@ -42,6 +42,7 @@ Tutorial on how to sort in c++
 
 * Implementation
   * A few things about writing in c++
-  `int varA;`
+        `int varA;`
+
 
 
