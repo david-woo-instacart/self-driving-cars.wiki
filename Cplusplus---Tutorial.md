@@ -47,7 +47,8 @@ Tutorial on how to sort in c++
        `// Program structure:
 // in c++, main executable code is in .cpp files. I think we have .cpp and .hpp files for modularization. i.e .hpp files can be shared with our executable code. Also, there may be a possibly on how it compiles
         int arrA[8];`
-       `// in c++, you need to specify the value type of array. the size is optional.
+       
+`// in c++, you need to specify the value type of array. the size is optional.
         int arrA[8];`
 
 
