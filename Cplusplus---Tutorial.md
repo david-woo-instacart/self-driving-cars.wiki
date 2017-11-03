@@ -70,8 +70,9 @@ Tutorial on how to sort in c++
 
 `// knowing the size of array is done through getting the side of the array / divided by the same of it's address. `
 
-`// interesting facts [>>](http://www.cplusplus.com/forum/beginner/12683/) does divide by power(2, X) `
-```
+`// interesting facts >> does divide by power(2, X) `
+[>>](http://www.cplusplus.com/forum/beginner/12683/)
+
 
 
 
