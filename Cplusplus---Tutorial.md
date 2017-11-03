@@ -74,6 +74,10 @@ Tutorial on how to sort in c++
 `// interesting facts >> does divide by power(2, X) `
 [>>](http://www.cplusplus.com/forum/beginner/12683/)
 
+* good merge sort tutorials https://www.youtube.com/watch?v=TzeBrDU-JaY
+
+* actual code http://www.sanfoundry.com/cpp-program-implement-merge-sort/
+
 
 
 
