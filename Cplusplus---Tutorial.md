@@ -34,5 +34,12 @@ Tutorial on how to sort in c++
     * [Big O Notation](https://en.wikipedia.org/wiki/Big_O_notation), this can thought of as the growth function O(n). How does the time grow with n? I think this we may not need to memorize and can do a quick look up.
     * Storage, can we sort it in place or we need to create multiple arrays ( i.e memory)
     * Search is done through an array which allows access to any index, whereas list have to index sequentially.
+* Solutions or Algorithms
+    * Merge sort. Concept:
+            * Divide array into half
+            * Sort each half
+            * Merge and sort each half
+
+* Implementation
 
 
