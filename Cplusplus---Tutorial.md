@@ -44,12 +44,35 @@ Tutorial on how to sort in c++
   * A few things about writing in c++
        
 
-       `// Program structure:
+`// Program structure:
 // in c++, main executable code is in .cpp files. I think we have .cpp and .hpp files for modularization. i.e .hpp files can be shared with our executable code. Also, there may be a possibly on how it compiles
         int arrA[8];`
        
-`// in c++, you need to specify the value type of array. the size is optional.
+`// Declarative language:
+in c++, you need to specify the value type of array. the size is optional.
         int arrA[8];`
+
+`// Functions and Pointers:
+
+void editarray(int * arr, int first_index, int second_index)
+{
+  arr[0] = 2;
+}
+
+// c++. Say you want to pass in array, do some manipulation in a function and then return the array. in c++, you can't return arrays but you can return a computation of the array. 
+if you want to do some manipulation on the array and return the array, you can [pass the pointer](https://www.tutorialspoint.com/cplusplus/cpp_passing_arrays_to_functions.htm) which is the address of the array. I think rationale is that in c++ it's declarative, so it i passed in a copy it would not know which address to store the new array or it could be preventative to prevent introducing orphan arrays that are not managed.
+
+// after passing the pointer, we can then modify the array directly
+
+// returning array. since we are editing the array, we can return a void function and we can access the array from the code that called the function
+
+// [print](https://stackoverflow.com/questions/1370323/printing-an-array-in-c) contents of an array is done by iterating
+
+// knowing the size of array is done through getting the side of the array / divided by the same of it's address. 
+
+// interesting facts [>>](http://www.cplusplus.com/forum/beginner/12683/) does divide by power(2, X) 
+`
+
 
 
 
