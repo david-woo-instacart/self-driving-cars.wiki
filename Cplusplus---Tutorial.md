@@ -41,5 +41,7 @@ Tutorial on how to sort in c++
       * Merge and sort each half
 
 * Implementation
+  * A few things about writing in c++
+  `int varA;`
 
 
