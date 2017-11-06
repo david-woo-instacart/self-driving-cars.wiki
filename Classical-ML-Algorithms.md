@@ -1,5 +1,7 @@
 Dimensions used to evaluate ML algorithms
 
+Inputs:
+
 * High dimension space - curse of high [dimensions](http://www.visiondummy.com/2014/04/curse-dimensionality-affect-classification/). i.e the more dimensions you have the more it specifically describes certain examples. i.e dimensions that describe two people or uses. 
       
      * Problem : overfitting. does well on train set but does not well on test set
@@ -7,3 +9,7 @@ Dimensions used to evaluate ML algorithms
            
           1. logistic regression : regularizers - penalize the number of weights/ coefficients or features used
           2. random forest: build alot of shallow trees. this prevents the trees from overfitting. Can only use top 3 variables each time
+
+* Scaling or normalizing inputs - if inputs have different means and std deviation. some algorithms will gravitate towards inputs with larger shifts in absolute values vs relative shifts. (i.e numeric values). Hence we need to scale. Logistic regression we need to scale. Forest do not since each feature is analyzed independently.
+
+* Multi-collinearity. Are variables correlated with each other
