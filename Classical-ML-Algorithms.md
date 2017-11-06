@@ -13,3 +13,6 @@ Inputs:
 * Scaling or normalizing inputs - if inputs have different means and std deviation. some algorithms will gravitate towards inputs with larger shifts in absolute values vs relative shifts. (i.e numeric values). Hence we need to scale. Logistic regression we need to scale. Forest do not since each feature is analyzed independently.
 
 * Multi-collinearity. Are variables correlated with each other
+
+Resources
+1. Good break down of algorithms [Link](https://www.quora.com/Why-does-Gradient-boosting-work-so-well-for-so-many-Kaggle-problems)
