@@ -4,4 +4,5 @@ Dimensions used to evaluate ML algorithms
       
      * Problem : overfitting. does well on train set but does not well on test set
      * Solutions : 
-           1. i) logistic regression : regularizers - penalize the number of weights/ coefficients or features used
+           
+          1. i) logistic regression : regularizers - penalize the number of weights/ coefficients or features used
