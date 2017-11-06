@@ -17,3 +17,4 @@ Inputs:
 Resources
 1. Good break down of algorithms [Link](https://www.quora.com/Why-does-Gradient-boosting-work-so-well-for-so-many-Kaggle-problems)
 2. This explains [gradient boosting](http://blog.kaggle.com/2017/01/23/a-kaggle-master-explains-gradient-boosting/) really well.
+3. This explains the curse of [dimensionality](http://www.visiondummy.com/2014/04/curse-dimensionality-affect-classification/) really well
