@@ -6,3 +6,4 @@ Dimensions used to evaluate ML algorithms
      * Solutions : 
            
           1. logistic regression : regularizers - penalize the number of weights/ coefficients or features used
+          2. 
