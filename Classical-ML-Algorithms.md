@@ -1,5 +1,6 @@
 Dimensions used to evaluate ML algorithms
 
-* High dimension space - curse of high dimensions. i.e the more dimensions you have the more it specifically describes certain examples. i.e dimensions that describe two people or uses. 
+* High dimension space - curse of high [dimensions](http://www.visiondummy.com/2014/04/curse-dimensionality-affect-classification/). i.e the more dimensions you have the more it specifically describes certain examples. i.e dimensions that describe two people or uses. 
       
      * Problem : overfitting. does well on train set but does not well on test set
+     * Solution : 
