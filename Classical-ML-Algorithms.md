@@ -6,4 +6,4 @@ Dimensions used to evaluate ML algorithms
      * Solutions : 
            
           1. logistic regression : regularizers - penalize the number of weights/ coefficients or features used
-          2. 
+          2. random forest: build alot of shallow trees. this prevents the trees from overfitting. Can only use top 3 variables each time
