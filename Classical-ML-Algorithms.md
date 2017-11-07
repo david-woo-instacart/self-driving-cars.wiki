@@ -14,6 +14,14 @@ Inputs:
 
 * Multi-collinearity. Are variables correlated with each other
 
+ML Recipe
+* a) how to split dataset. Get a list of random integers and then get first x indexes
+* b) how to do hyper params . Use RandomizedSearchCV.
+http://scikit-learn.org/stable/modules/generated/sklearn.model_selection.RandomizedSearchCV.html#sklearn.model_selection.RandomizedSearchCV
+http://scikit-learn.org/stable/auto_examples/model_selection/plot_randomized_search.html
+* c) one way to debug confusion matrix model
+http://scikit-learn.org/stable/auto_examples/model_selection/plot_confusion_matrix.html
+
 Resources
 1. Good break down of algorithms [Link](https://www.quora.com/Why-does-Gradient-boosting-work-so-well-for-so-many-Kaggle-problems)
 2. This explains [gradient boosting](http://blog.kaggle.com/2017/01/23/a-kaggle-master-explains-gradient-boosting/) really well.
