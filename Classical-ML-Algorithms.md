@@ -22,6 +22,13 @@ http://scikit-learn.org/stable/auto_examples/model_selection/plot_randomized_sea
 * c) one way to debug confusion matrix model
 http://scikit-learn.org/stable/auto_examples/model_selection/plot_confusion_matrix.html
 
+Implementation Recipe
+* Dataset - import from sql into a pandas dataframe
+* Features - create a list of features. One list for numerical. One list for categorical. A list is useful to index into pandas dataframe (New)
+* Feature engineering - for categorical, create dummy variables and replace nulls.  for numeric, remove outliers. It seems for boosted gradient regression we do not need to scale.
+* Train model - choose algorithm and then tune hyper params using random search ( New) 
+* Prediction - return mean predicted value and also return upper and lower quantile. the quantile can help provide a range of values. The quantile is produced by performing [quantile](http://scikit-learn.org/stable/modules/generated/sklearn.ensemble.GradientBoostingRegressor.html) regression. Alpha specifies the quantile. ( New)
+
 Resources
 1. Good break down of algorithms [Link](https://www.quora.com/Why-does-Gradient-boosting-work-so-well-for-so-many-Kaggle-problems)
 2. This explains [gradient boosting](http://blog.kaggle.com/2017/01/23/a-kaggle-master-explains-gradient-boosting/) really well.
