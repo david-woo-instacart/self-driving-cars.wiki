@@ -24,6 +24,7 @@ http://scikit-learn.org/stable/auto_examples/model_selection/plot_confusion_matr
 
 Implementation Recipe
 * Dataset - import from sql into a pandas dataframe
+* Partition dataset - Numpy can use index method. for pandas, there is df.sample(frac = x). then can do df.drop(df.sample(frac=x) to get the inverse. each row has an index.
 * Features - create a list of features. One list for numerical. One list for categorical. A list is useful to index into pandas dataframe (New)
 * Feature engineering - for categorical, create dummy variables and replace nulls.  for numeric, remove outliers. It seems for boosted gradient regression we do not need to scale.
 * Train model - choose algorithm and then tune hyper params using random search ( New)
