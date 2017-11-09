@@ -26,8 +26,11 @@ Implementation Recipe
 * Dataset - import from sql into a pandas dataframe
 * Features - create a list of features. One list for numerical. One list for categorical. A list is useful to index into pandas dataframe (New)
 * Feature engineering - for categorical, create dummy variables and replace nulls.  for numeric, remove outliers. It seems for boosted gradient regression we do not need to scale.
-* Train model - choose algorithm and then tune hyper params using random search ( New) 
+* Train model - choose algorithm and then tune hyper params using random search ( New)
+* Models - Options are linear regression, gradient boosted regression and SVR 
+* Evaluation - in practice, we can do 75% of data with random search and 25% to test data. it may be possible that random search already splits data into 3: train, validation and test. random search stops after 10 iterations. Metric is RMSE and also good to see ME to see if model is bias. RMSE / mean to tell relative accuracy. For random search, see hyper params for each model and add to random search.
 * Prediction - return mean predicted value and also return upper and lower quantile. the quantile can help provide a range of values. The quantile is produced by performing [quantile](http://scikit-learn.org/stable/modules/generated/sklearn.ensemble.GradientBoostingRegressor.html) regression. Alpha specifies the quantile. ( New)
+* Quantile is produced by quantile regression. This can be used to produce a buffer to mitigate risk when deliveries are late.
 
 Algorithm Intuition
 * Gradient Boosted Regression. Uses node impurity to determine best split. In regression, this similar to minimizing [sum of square errors](https://towardsdatascience.com/boosting-algorithm-gbm-97737c63daa3).
