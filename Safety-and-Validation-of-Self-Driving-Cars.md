@@ -6,7 +6,7 @@ Articles
 * https://arxiv.org/abs/1708.06374
 * [waymo](https://static.googleusercontent.com/media/www.google.com/en//selfdrivingcar/files/reports/report-0816.pdf) monthly reports 
 * High level report on how waymo thinks about [safety](https://storage.googleapis.com/sdc-prod/v1/safety-report/waymo-safety-report-2017-10.pdf)
-* This contains list of fields/ [metrics](https://crashstats.nhtsa.dot.gov/Api/Public/Publication/812320) that transportation department typically logs
+* Traffic department relies on GES. This is a system of metrics and procedures to log crash statistics. This contains list of fields/ [metrics](https://crashstats.nhtsa.dot.gov/Api/Public/Publication/812320) that transportation department typically logs
 
 “Description of the SHRP 2 Naturalistic Database and the Crash, Near-Crash, and Baseline Data
 Sets.” Virginia Tech Transportation Institute (VTTI), April 2016. https://vtechworks.lib.vt.edu/bitstream/
