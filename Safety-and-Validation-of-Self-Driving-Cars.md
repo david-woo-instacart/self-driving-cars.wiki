@@ -4,3 +4,9 @@ Goal
 
 Articles
 * https://arxiv.org/abs/1708.06374
+* [waymo](https://static.googleusercontent.com/media/www.google.com/en//selfdrivingcar/files/reports/report-0816.pdf) monthly reports 
+* High level report on how waymo thinks about [safety](https://storage.googleapis.com/sdc-prod/v1/safety-report/waymo-safety-report-2017-10.pdf)
+
+“Description of the SHRP 2 Naturalistic Database and the Crash, Near-Crash, and Baseline Data
+Sets.” Virginia Tech Transportation Institute (VTTI), April 2016. https://vtechworks.lib.vt.edu/bitstream/
+handle/10919/70850/SHRP_2_CrashNearCrashBaselineReport_4-25-16.pdf?sequence=1
