@@ -2,6 +2,19 @@ Goal
 1. How to measure safety and validation of vehicles? Do we compare human vs robot miles?
 2. How to define safety or teach a car to be safe? How to reduce incident rates?
 
+Safety considerations
+* Behavioral - driving decisions/ behavior
+* Functional - system fault/ failure, (back up systems)
+* Crash - crash safety
+* Operational - vehicle and passengers
+* Non-collisions - vehicle to vehicle
+
+Crashes can be broken down into these categories
+* Rear end - following too close
+* Intersection - turning
+* Road departure
+
+
 Articles
 * https://arxiv.org/abs/1708.06374
 * [waymo](https://static.googleusercontent.com/media/www.google.com/en//selfdrivingcar/files/reports/report-0816.pdf) monthly reports 
