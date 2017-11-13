@@ -20,7 +20,7 @@ Category of metrics
 * Driver facts ( alcohol, vision, speed, violations, age)
 * Vehicle ( movement prior, driver maneurvor)
 
-My sense is 
+My sense is ( This is also pretty useful). Double down on what works
 * Driving environment ( not car, surroundings)
 * Driving behavior ( car and decision making)
 * Other car behaviors
