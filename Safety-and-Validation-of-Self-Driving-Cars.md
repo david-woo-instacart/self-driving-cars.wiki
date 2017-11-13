@@ -34,6 +34,7 @@ Articles
 * Traffic department relies on GES. This is a system of metrics and procedures to log crash statistics. This contains list of fields/ [metrics](https://crashstats.nhtsa.dot.gov/Api/Public/Publication/812320) that transportation department typically logs
 * Traffic department research to correlate events with [pre-crash](https://www.nhtsa.gov/sites/nhtsa.dot.gov/files/pre-crash_scenario_typology-final_pdf_version_5-2-07.pdf) data. See page 21 for useful categorization
 * Example python code to find [correlation](https://www.datarobot.com/blog/python-getting-started-with-data-science/) between traffic datasets
+* Example of [fault](http://www.electronicdesign.com/automotive/formula-accounts-fault-self-driving-vehicle-accidents) to see if self driving car at fault
 
 “Description of the SHRP 2 Naturalistic Database and the Crash, Near-Crash, and Baseline Data
 Sets.” Virginia Tech Transportation Institute (VTTI), April 2016. https://vtechworks.lib.vt.edu/bitstream/
