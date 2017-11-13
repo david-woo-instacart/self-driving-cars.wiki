@@ -24,8 +24,18 @@ http://scikit-learn.org/stable/auto_examples/model_selection/plot_confusion_matr
 
 Implementation Recipe
 * Dataset - import from sql into a pandas dataframe
+* Inputs
+    * Feature engineering - Transform/scale/augment features. Also fill or remove missing values
+    * Feature selection - use SVC to rank features by importance and use select to pick features above threshold. Keep iterating here. data is king for machine learning, tends to underfit.
+    * Implementation - create a list of features. One list for numerical. One list for categorical. A list is useful to index into pandas dataframe (New)
+* Modeling
+    * Use top performing algorithms. Options are linear regression, gradient boosted regression and SVR
+    * Use random search to determine hyper params
+* Output
+    * Eval: Precision and recall
+    * Use feature importance to see what variables are important.
+
 * Partition dataset - Numpy can use index method. for pandas, there is df.sample(frac = x). then can do df.drop(df.sample(frac=x) to get the inverse. each row has an index.
-* Features - create a list of features. One list for numerical. One list for categorical. A list is useful to index into pandas dataframe (New)
 * Feature engineering - for categorical, create dummy variables and replace nulls.  for numeric, remove outliers. It seems for boosted gradient regression we do not need to scale.
 * Train model - choose algorithm and then tune hyper params using random search ( New)
 * Models - Options are linear regression, gradient boosted regression and SVR
