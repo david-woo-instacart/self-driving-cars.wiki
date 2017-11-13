@@ -3,6 +3,14 @@
 * Pandas is built on top of numpy. is a high level concept framework. similar concept to keras is to tensorflow
 
 * Some useful rules of thumb. () = function, [] = index into array
+* Exploration
+     * pd.columns
+* Aggregations
+     * pd.groupby('cols').agg({col:metric, col:metric})
+* Casting variables
+     * pd['col'].astype('category')
+* Remove from list
+     * list.remove
 * Some useful data explorations
 * Response variable - plot to see what range of values are. are the range of values what you expect
 * Plot relationship between response variable and predictors. Are the relationships linear, log-linear, non-linear?
