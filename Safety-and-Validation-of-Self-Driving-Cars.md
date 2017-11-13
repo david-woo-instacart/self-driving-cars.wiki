@@ -9,10 +9,22 @@ Safety considerations
 * Operational - vehicle and passengers
 * Non-collisions - vehicle to vehicle
 
-Crashes can be broken down into these categories
+Crashes can be broken down into these categories ( This was the most useful)
 * Rear end - following too close
 * Intersection - turning
-* Road departure
+* Road departure - stay within lane/ going off road
+* Lane change - passing other cars
+
+Category of metrics
+* Driving environment ( light, weather, roadway ( curve, straight), day of week, intersection, speed limit
+* Driver facts ( alcohol, vision, speed, violations, age)
+* Vehicle ( movement prior, driver maneurvor)
+
+My sense is 
+* Driving environment ( not car, surroundings)
+* Driving behavior ( car and decision making)
+* Other car behaviors
+* Passenger and car experience
 
 
 Articles
