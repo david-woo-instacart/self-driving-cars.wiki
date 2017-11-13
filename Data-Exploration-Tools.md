@@ -21,6 +21,8 @@
            * df.groupby().agg({'col':list_of_agg,'col':list_of_agg})
      * Joins
            * pd.merge(df1,df2,on='col1',how='left')
+     * Unions
+           * pd.concat(df1,df2)
 * Some useful data explorations
 * Response variable - plot to see what range of values are. are the range of values what you expect
 * Plot relationship between response variable and predictors. Are the relationships linear, log-linear, non-linear?
