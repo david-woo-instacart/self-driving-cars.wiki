@@ -13,8 +13,9 @@
      * list.remove
 * Useful Operations
      * Filter
-           * Rows df[(df['col'] == value) & (df['col1' == value)]
-           * Cols df[list_of_col]]
+       * Rows df[(df['col'] == value) & (df['col1' == value)]
+       * Cols df[list_of_col]]
+           
      * Group by 
            * df.groupby(list_of_col)
      * Aggregations
