@@ -5,8 +5,6 @@
 * Some useful rules of thumb. () = function, [] = index into array
 * Exploration
      * pd.columns
-* Aggregations
-     * pd.groupby('cols').agg({col:metric, col:metric})
 * Casting variables
      * pd['col'].astype('category')
 * Remove from list
