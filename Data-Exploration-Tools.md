@@ -15,7 +15,8 @@
        * Cols df[list_of_col]]
        * Using loc: .loc['2010-08-10'] filter for time series
        * Using loc: .loc[df['col']==value]
-           
+       * Using loc: uses an index to slice. either row index or col index
+          
      * Group by 
        * df.groupby(list_of_col)
      * Aggregations
@@ -27,8 +28,11 @@
      * Plotting
        * pd.plot(subplots=True,kind = ['box','hist'])
      * Timeseries and chaining
+       * Indexing. Index is the secret sauce. pd.to_datetime('col'). df.set_index('col',inplace = ' True'
        * df.resample('D').max() , get the max per day
        * df.rolling(window=10).mean() , get rolling average
+* Time series prediction
+   * Ah-ha moment for me was framing the problem, are there early signals to determine if an earthquake is going to happen. similar in SDC can we correlate certain events with incidents. An idea is forming a transition state matrix or markov chain where t0, t-1,t-2 and have aggregate metrics #, distance, time ( space - time metrics)
 * Some useful data explorations
 * Response variable - plot to see what range of values are. are the range of values what you expect
 * Plot relationship between response variable and predictors. Are the relationships linear, log-linear, non-linear?
