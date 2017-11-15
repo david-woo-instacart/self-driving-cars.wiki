@@ -22,7 +22,10 @@
      * Aggregations
        * df.groupby().agg({'col':list_of_agg,'col':list_of_agg})
      * Joins
-       * pd.merge(df1,df2,on='col1',how='left')
+       * In python, there are merge and join. merge allow joins across multiple columns, this is my preference. choosing the function with more flexibility.
+       * pd.merge(df1,df2,on=['col1','col2'],right_on='col1',left_on='col2',how='left')
+       * pd.merge_ordered. this is useful when there is an date column. pd.merge_ordered(df1,df2,on=['col1','col2'],how='left')
+       * pd.merge_of. This is useful when there are datasets with diff time frequency. i.e yearly and monthly. it joins monthly where year ( start date) is less than the month. pd.merge_asof(df1,df2,left_on='col1',right_on='col2')
      * Unions
        * pd.concat(df1,df2)
      * Plotting
