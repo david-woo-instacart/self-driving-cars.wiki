@@ -41,4 +41,5 @@ Sets.” Virginia Tech Transportation Institute (VTTI), April 2016. https://vtec
 handle/10919/70850/SHRP_2_CrashNearCrashBaselineReport_4-25-16.pdf?sequence=1
 
 * Useful datasets
-   * Michigan collected naturalistic [datasets](https://www.its-rde.net/index.php/data/searchdata?ops=2) here 
+   * Michigan collected naturalistic [datasets](https://www.its-rde.net/index.php/data/searchdata?ops=2) here
+   * Data dictionary located [here](https://www.its-rde.net/index.php/component/jdownloads/send/30/152?option=com_jdownloads) 
