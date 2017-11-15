@@ -19,8 +19,16 @@
           
      * Group by 
        * df.groupby(list_of_col)
+       * df.groupby (df2['col1']). Group by another dataframe, this is useful if another dataframe is like a mapping table.
      * Aggregations
-       * df.groupby().agg({'col':list_of_agg,'col':list_of_agg})
+       * df.groupby().agg(['agg1','agg2']). Aggregate all columns by multiple aggregations.
+       * df.groupby().agg({'col':list_of_agg,'col':list_of_agg}) Aggregate specific columns by specific aggregations.
+       * df.groupby().transform(). This partitions by the columns in the group by and then does the aggregation. So rows are still preserved and values are attached. i.e like showing the median across groups.
+       * df.groupby().transform(custom_agg). Can define your own function and pass this in. _**This might be likely something I would test**_
+       * df.groupby().transform(custom_agg). Can define your own function and pass this in. _**This might be likely something I would test**_
+       * df.groupby().filter()
+       * df.map({True:value,False:value}). This is like ifelse in R.
+       * df.groupby[series from other dataframe,'col']
      * Joins
        * In python, there are merge and join. merge allow joins across multiple columns, this is my preference. choosing the function with more flexibility.
        * **pd.merge** (df1, df2, on=['col1','col2'], right_on='col1', left_on='col2', how='left')
