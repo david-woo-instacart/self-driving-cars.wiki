@@ -46,7 +46,7 @@
 
 
 
-
+Strategies:
 * Time series prediction
    * Ah-ha moment for me was framing the problem, are there early signals to determine if an earthquake is going to happen. similar in SDC can we correlate certain events with incidents. An idea is forming a transition state matrix or markov chain where t0, t-1,t-2 and have aggregate metrics #, distance, time ( space - time metrics)
 * Some useful data explorations
