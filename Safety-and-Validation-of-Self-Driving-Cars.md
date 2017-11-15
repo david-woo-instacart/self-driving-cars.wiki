@@ -32,6 +32,11 @@ My sense is ( This is also pretty useful). Double down on what works
 * Other car behaviors
 * Passenger and car experience
 
+Feel like what is important
+* Is really scenario coverage. From this [article](https://medium.com/self-driven/a-decade-after-darpa-our-view-on-the-state-of-the-art-in-self-driving-cars-3e8698e6afe8)
+* Inputs ( Dimensions) >>> Scenarios >>> Variation of environment factors
+
+
 
 Articles
 * https://arxiv.org/abs/1708.06374
