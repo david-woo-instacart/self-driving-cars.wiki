@@ -20,6 +20,12 @@ Category of metrics
 * Driver facts ( alcohol, vision, speed, violations, age)
 * Vehicle ( movement prior, driver maneurvor)
 
+Degrees of Freedom for metrics:
+* Vehicle
+* Other Vehicle
+* Environment ( i.e lanes)
+* Sensors ( kinematics, positioning, radar) or (position,direction,acceleration,speed)
+
 My sense is ( This is also pretty useful). Double down on what works
 * Driving environment ( not car, surroundings)
 * Driving behavior ( car and decision making)
