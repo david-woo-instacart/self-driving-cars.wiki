@@ -39,3 +39,6 @@ Articles
 “Description of the SHRP 2 Naturalistic Database and the Crash, Near-Crash, and Baseline Data
 Sets.” Virginia Tech Transportation Institute (VTTI), April 2016. https://vtechworks.lib.vt.edu/bitstream/
 handle/10919/70850/SHRP_2_CrashNearCrashBaselineReport_4-25-16.pdf?sequence=1
+
+* Useful datasets
+   * Michigan collected naturalistic [datasets](https://www.its-rde.net/index.php/data/searchdata?ops=2) here 
