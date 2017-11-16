@@ -70,3 +70,5 @@ Resources
 * [Comparison](https://pandas.pydata.org/pandas-docs/stable/comparison_with_r.html) of R data frame and pandas commands 
 * Useful courses
 https://www.datacamp.com/courses/merging-dataframes-with-pandas
+* Cheat sheet for pandas
+https://github.com/pandas-dev/pandas/blob/master/doc/cheatsheet/Pandas_Cheat_Sheet.pdf
