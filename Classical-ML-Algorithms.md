@@ -35,6 +35,10 @@ Implementation Recipe
     * Eval: Precision and recall
     * Use feature importance to see what variables are important.
 
+Useful tooling
+* Creating numpy array. first add training images to list and then use list to create numpy array.
+* Ideally, we should have a cheat sheet for python operations
+
 * Partition dataset - Numpy can use index method. for pandas, there is df.sample(frac = x). then can do df.drop(df.sample(frac=x) to get the inverse. each row has an index.
 * Feature engineering - for categorical, create dummy variables and replace nulls.  for numeric, remove outliers. It seems for boosted gradient regression we do not need to scale.
 * Train model - choose algorithm and then tune hyper params using random search ( New)
