@@ -1,0 +1,1 @@
+1. Drive.ai partners with coursera to teach self driving car concepts. See week 3. https://www.coursera.org/learn/convolutional-neural-networks
